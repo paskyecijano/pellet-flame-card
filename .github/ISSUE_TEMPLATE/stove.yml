@@ -1,0 +1,37 @@
+name: My stove / Mi estufa
+description: Tell us if the card works with your stove, or which states it does not understand.
+labels: ["stove"]
+body:
+  - type: input
+    id: stove
+    attributes:
+      label: Stove brand and model / Marca y modelo
+    validations:
+      required: true
+  - type: input
+    id: integration
+    attributes:
+      label: Integration / Integración
+      description: Name or link of the Home Assistant integration that connects your stove.
+    validations:
+      required: true
+  - type: dropdown
+    id: works
+    attributes:
+      label: Does it work? / ¿Funciona?
+      options:
+        - Yes, everything / Sí, todo
+        - Partly / A medias
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: states
+    attributes:
+      label: States of your stove / Estados de tu estufa
+      description: "The values that the state sensor shows, and what the stove was doing. For example: Work - heating."
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong or missing / Qué falla o qué falta
+      description: Screenshots help. Please hide addresses, keys and serial numbers. / Tapa direcciones, claves y números de serie.
