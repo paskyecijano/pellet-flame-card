@@ -39,7 +39,12 @@ If your stove has no connection of its own, this is not your card. [Pellet Stove
 
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=paskyecijano&repository=pellet-flame-card&category=plugin)
 
-Or by hand: HACS → three dots → **Custom repositories** → paste `https://github.com/paskyecijano/pellet-flame-card`, type **Dashboard** → download it and reload the page.
+Or by hand:
+
+1. In Settings → **Marketplace**, tap **Add from link** and paste `https://github.com/paskyecijano/pellet-flame-card`.
+2. Look for **Pellet Flame Card**, install it and reload the page.
+
+With an older Home Assistant, where HACS is installed apart: HACS → three dots → **Custom repositories**, paste the same address and choose the type **Dashboard**.
 
 ### Without HACS
 

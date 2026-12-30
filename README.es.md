@@ -39,7 +39,12 @@ Si tu estufa no tiene conexión propia, esta no es tu tarjeta. [Pellet Stove Car
 
 [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=paskyecijano&repository=pellet-flame-card&category=plugin)
 
-O a mano: HACS → tres puntos → **Repositorios personalizados** → pega `https://github.com/paskyecijano/pellet-flame-card`, tipo **Panel de control** → descárgala y recarga la página.
+O a mano:
+
+1. En Ajustes → **Marketplace**, toca **Añadir desde enlace** y pega `https://github.com/paskyecijano/pellet-flame-card`.
+2. Busca **Pellet Flame Card**, instálala y recarga la página.
+
+Con un Home Assistant más antiguo, donde HACS se instala aparte: HACS → tres puntos → **Repositorios personalizados**, pega la misma dirección y elige el tipo **Panel de control**.
 
 ### Sin HACS
 
