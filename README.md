@@ -1,5 +1,11 @@
 # Pellet Flame Card
 
+[![Latest release](https://img.shields.io/github/v/release/paskyecijano/pellet-flame-card)](https://github.com/paskyecijano/pellet-flame-card/releases)
+[![HACS: custom](https://img.shields.io/badge/HACS-Custom-orange)](https://hacs.xyz)
+[![Validate](https://img.shields.io/github/actions/workflow/status/paskyecijano/pellet-flame-card/validate.yml?branch=main&label=validate)](https://github.com/paskyecijano/pellet-flame-card/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/paskyecijano/pellet-flame-card/blob/main/LICENSE)
+[![Community forum](https://img.shields.io/badge/community-forum-brightgreen)](https://community.home-assistant.io/t/pellet-flame-card-an-animated-card-for-connected-pellet-stoves/1041683)
+
 An animated Home Assistant card for pellet stoves that are **already connected** to Home Assistant. See at a glance what the stove is doing, and turn it on, set the temperature, the power and the fan.
 
 [Español](README.es.md)

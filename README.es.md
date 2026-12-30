@@ -1,5 +1,11 @@
 # Pellet Flame Card
 
+[![Última versión](https://img.shields.io/github/v/release/paskyecijano/pellet-flame-card)](https://github.com/paskyecijano/pellet-flame-card/releases)
+[![HACS: custom](https://img.shields.io/badge/HACS-Custom-orange)](https://hacs.xyz)
+[![Validate](https://img.shields.io/github/actions/workflow/status/paskyecijano/pellet-flame-card/validate.yml?branch=main&label=validate)](https://github.com/paskyecijano/pellet-flame-card/actions/workflows/validate.yml)
+[![Licencia: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/paskyecijano/pellet-flame-card/blob/main/LICENSE)
+[![Foro de la comunidad](https://img.shields.io/badge/community-forum-brightgreen)](https://community.home-assistant.io/t/pellet-flame-card-an-animated-card-for-connected-pellet-stoves/1041683)
+
 Una tarjeta animada de Home Assistant para estufas de pellet que **ya están conectadas** a Home Assistant. De un vistazo ves qué está haciendo la estufa, y puedes encenderla y ajustar la temperatura, la potencia y el ventilador.
 
 [English](README.md)
