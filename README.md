@@ -1,7 +1,7 @@
 # Pellet Flame Card
 
 [![Latest release](https://img.shields.io/github/v/release/paskyecijano/pellet-flame-card)](https://github.com/paskyecijano/pellet-flame-card/releases)
-[![HACS: custom](https://img.shields.io/badge/HACS-Custom-orange)](https://hacs.xyz)
+[![HACS: default](https://img.shields.io/badge/HACS-Default-blue)](https://hacs.xyz)
 [![Validate](https://img.shields.io/github/actions/workflow/status/paskyecijano/pellet-flame-card/validate.yml?branch=main&label=validate)](https://github.com/paskyecijano/pellet-flame-card/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/paskyecijano/pellet-flame-card/blob/main/LICENSE)
 [![Community forum](https://img.shields.io/badge/community-forum-brightgreen)](https://community.home-assistant.io/t/pellet-flame-card-an-animated-card-for-connected-pellet-stoves/1041683)
@@ -43,14 +43,12 @@ If your stove has no connection of its own, this is not your card. [Pellet Stove
 
 ### With HACS
 
+1. In Settings → **Marketplace** (with an older Home Assistant, open **HACS**), search for **Pellet Flame Card**.
+2. Install it and reload the page.
+
+Or open it directly:
+
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=paskyecijano&repository=pellet-flame-card&category=plugin)
-
-Or by hand:
-
-1. In Settings → **Marketplace**, tap **Add from link** and paste `https://github.com/paskyecijano/pellet-flame-card`.
-2. Look for **Pellet Flame Card**, install it and reload the page.
-
-With an older Home Assistant, where HACS is installed apart: HACS → three dots → **Custom repositories**, paste the same address and choose the type **Dashboard**.
 
 ### Without HACS
 
